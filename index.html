@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #title{
+            display: inline;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="title">This is my website</div>
+    <button class="btn">click</button>
+
+    <script src="jquery-4.0.0.slim.js"></script>
+    <script>
+        $('.btn').click(function(){
+            $('#title').text('Hello')
+        })
+
+        $('#title').hover(function(){
+            $(this).css({'background-color': 'red', 'color': "yellow"})
+        },function(){
+             $(this).css({'background-color': 'white', 'color': "black"})
+        })
+    </script>
+</body>
+</html>

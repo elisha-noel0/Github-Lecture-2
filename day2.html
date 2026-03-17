@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="t1" style="display: none;">JQuery</h1>
+    <button class="visible">visible</button>
+    <button class="hide">hide</button>
+    <button class="toggle">toggle</button>
+
+
+    <script src="jquery-4.0.0.slim.js"></script>
+
+    <script>
+        $(document).ready(function(){
+            $('.visible').click(function(){
+                $('#t1').show()
+            })
+
+            $('.hide').click(function(){
+                $('#t1').hide()
+            })
+            $('.toggle').click(function(){
+                $('#t1').toggle()
+            })
+        })
+    </script>
+</body>
+</html>
